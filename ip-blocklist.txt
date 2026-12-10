@@ -350,6 +350,24 @@
 217.120.187.18/32 # AS9143 Ziggo B.V., ISP, abuse@ziggo.nl, https://ipinfo.io/217.120.187.18
 217.122.203.192/32 # AS9143 Ziggo B.V., ISP, abuse@ziggo.nl, https://ipinfo.io/217.122.203.192
 217.123.193.6/32 # AS9143 Ziggo B.V., ISP, abuse@ziggo.nl, https://ipinfo.io/217.123.193.6
-##############################################################################################################
-##########################END OF: RAUL ADD 11-11-26 WITH GEM##################################################
-##############################################################################################################
+5.255.0.0/16 # AS13238 YANDEX LLC, Hosting, abuse@yandex.ru, https://ipinfo.io/5.255.98.153
+62.250.127.0/24 # AS3257 GTT Communications Inc., Hosting, abuse@gtt.net, https://ipinfo.io/62.250.127.96
+62.250.205.0/24 # AS3257 GTT Communications Inc., Hosting, abuse@gtt.net, https://ipinfo.io/62.250.205.223
+64.238.192.0/19 # AS32244 Liquid Web, L.L.C., Hosting, abuse@liquidweb.com, https://ipinfo.io/64.238.204.114
+77.238.224.0/19 # AS43350 NForce Entertainment B.V., Hosting, abuse@nforce.com, https://ipinfo.io/77.238.239.52
+89.38.96.0/21 # AS49981 WorldStream B.V., Hosting, abuse@worldstream.nl, https://ipinfo.io/89.38.97.151
+89.39.104.0/21 # AS49981 WorldStream B.V., Hosting, abuse@worldstream.nl, https://ipinfo.io/89.39.104.193
+91.148.244.0/24 # AS44477 Stark Industries Solutions Ltd, Hosting, abuse@stark-industries.solutions, https://ipinfo.io/91.148.244.86
+103.251.167.0/24 # AS141995 Contabo Asia Private Limited, Hosting, abuse@contabo.com, https://ipinfo.io/103.251.167.126
+137.59.8.0/24 # AS136787 Packethub S.A., Hosting, abuse@packethub.net, https://ipinfo.io/137.59.8.153
+138.199.0.0/18 # AS60068 Datacamp Limited, Hosting, abuse@datacamp.co.uk, https://ipinfo.io/138.199.7.160
+185.107.56.0/22 # AS200651 FlokiNET ehf, Hosting, abuse@flokinet.is, https://ipinfo.io/185.107.56.212
+185.132.132.0/22 # AS56630 Melbikomas UAB, Hosting, abuse@melbicom.net, https://ipinfo.io/185.132.132.185
+185.132.176.0/22 # AS203020 HostRoyale Technologies Pvt Ltd, Hosting, abuse@hostroyale.com, https://ipinfo.io/185.132.178.138
+185.165.240.0/22 # AS199524 G-Core Labs S.A., Hosting, abuse@gcore.com, https://ipinfo.io/185.165.242.50
+185.177.124.0/22 # AS12876 Scaleway S.A.S., Hosting, abuse@scaleway.com, https://ipinfo.io/185.177.124.191
+185.183.32.0/22 # AS47583 Hostinger International Limited, Hosting, abuse@hostinger.com, https://ipinfo.io/185.183.34.102
+185.184.192.0/22 # AS61317 IPXO Limited, Hosting, abuse@ipxo.com, https://ipinfo.io/185.184.195.136
+190.2.144.0/20 # AS49981 WorldStream B.V., Hosting, abuse@worldstream.nl, https://ipinfo.io/190.2.148.245
+212.8.240.0/20 # AS9009 M247 Europe SRL, Hosting, abuse@m247.com, https://ipinfo.io/212.8.243.117
+216.252.224.0/19 # AS36647 Yahoo Inc., Hosting, network-abuse@yahooinc.com, https://ipinfo.io/216.252.238.50
