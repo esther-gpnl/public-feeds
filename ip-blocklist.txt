@@ -373,7 +373,6 @@
 216.252.224.0/19 # AS36647 Yahoo Inc., Hosting, network-abuse@yahooinc.com, https://ipinfo.io/216.252.238.50
 5.255.0.0/16 # AS13238 YANDEX LLC, Hosting, abuse@yandex.ru, https://ipinfo.io/5.255.98.153
 45.82.64.0/22 # AS394711 Limenet, Hosting, abuse@limenet.co, https://ipinfo.io/45.82.64.233
-45.142.144.0/22 # AS47890 UNMANAGED LTD, Hosting, abuse@unmanaged.uk, https://ipinfo.io/45.142.146.209
 89.39.104.0/21 # AS49981 WorldStream B.V., Hosting, abuse@worldstream.nl, https://ipinfo.io/89.39.107.190
 103.251.167.0/24 # AS141995 Contabo Asia Private Limited, Hosting, abuse@contabo.com, https://ipinfo.io/103.251.167.126
 149.34.244.0/24 # AS60068 Datacamp Limited, Hosting, abuse@datacamp.co.uk, https://ipinfo.io/149.34.244.158
