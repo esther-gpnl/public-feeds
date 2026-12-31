@@ -384,3 +384,15 @@
 190.2.144.0/20 # AS49981 WorldStream B.V., Hosting, abuse@worldstream.nl, https://ipinfo.io/190.2.151.163
 212.34.132.0/22 # AS44477 Stark Industries Solutions Ltd, Hosting, abuse@stark-industries.solutions, https://ipinfo.io/212.34.132.12
 216.252.224.0/19 # AS36647 Yahoo Inc., Hosting, network-abuse@yahooinc.com, https://ipinfo.io/216.252.238.50
+##############################################################################################################
+##########################RAUL ADD: GPI HACK VERDACHTE IPs####################################################
+##############################################################################################################
+144.172.86.21/32
+130.94.108.151/32
+47.245.133.239/32
+48.45.6.128/32
+187.15.95.144/32
+179.40.31.153/32
+144.172.86.9/32
+104.196.203.163/32
+192.168.59.0/24 # "Amazon office" GL5 segment volgens Andi, veel verdachte activiteit gezien in FortiAnalyser
